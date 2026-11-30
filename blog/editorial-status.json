@@ -1,12 +1,12 @@
 {
   "knownGaps": [],
-  "lastPost": "v2/blog/posts/2026-11-27-tims3-tim-3t26-torres-caixa-lucro.html",
-  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (WMT, INTU, ALL, UBER e BRK-B).",
+  "lastPost": "v2/blog/posts/2026-11-30-nvidia-nvda-receita-caixa-estoque-margem.html",
+  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (TIMS3, ITUB4, WEGE3, KLBN4 e ANIM3).",
   "owner": "IA em Loop",
-  "reading": "A edição de 27/11 analisa a TIM no 3T26: receita líquida de R$ 7,07 bi (+5,3% a/a), EBITDA normalizado de R$ 3,70 bi (+6,7%), fluxo de caixa operacional gerencial de R$ 1,94 bi (+11,6%) e lucro líquido normalizado de R$ 1,11 bi (-7,8%). O acordo de longo prazo com a SBA abrange cerca de 16% das torres usadas, mas não teve prazo, valor ou economia divulgados.",
+  "reading": "A edição de 30/11 analisa a NVIDIA no 3T FY27: receita de US$ 115,8 bi (+103% a/a), lucro líquido GAAP de US$ 65,3 bi e fluxo de caixa livre de aproximadamente US$ 43,8 bi. O contraponto está nos estoques de US$ 39,7 bi (+86% desde janeiro), na concentração de cerca de 93% da receita em Data Center, na margem bruta projetada de 71% a 72% e na investigação independente que continua após a reintegração de Jensen Huang ao cargo de CEO.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-acao-b3",
-    "leitura-de-resultado-de-telecom-e-infraestrutura",
+    "estudo-educacional-de-stock-eua",
+    "leitura-de-resultado-de-semicondutores-e-inteligencia-artificial",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -19,16 +19,16 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "TIM S.A. — release de resultados do 3T26, publicado em 09/11/2026",
-    "TIM S.A. — informacoes trimestrais de 30/09/2026, publicadas em 09/11/2026",
-    "TIM S.A. — comunicado sobre acordo de infraestrutura com a SBA, 25/11/2026"
+    "NVIDIA — resultados do 3T do ano fiscal de 2027, publicados em 17/11/2026",
+    "NVIDIA — informacoes financeiras suplementares do trimestre encerrado em 25/10/2026, arquivadas na SEC",
+    "NVIDIA — comunicado sobre a reintegracao de Jensen Huang e continuidade da investigacao independente, 23/11/2026"
   ],
-  "tickerOfTheDay": "TIMS3",
-  "assetTypeOfTheDay": "acao_b3",
+  "tickerOfTheDay": "NVDA",
+  "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "pronto_para_publicacao_v2",
-  "editorialDate": "2026-11-27",
-  "dateModified": "2026-11-27",
-  "informationCutoff": "2026-11-27",
-  "updatedAt": "2026-11-27"
+  "editorialDate": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "informationCutoff": "2026-11-30",
+  "updatedAt": "2026-11-30"
 }
