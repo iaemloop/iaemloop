@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Tegma assina aquisição de 70% da ABC Cargas</title>
+  <desc id="desc">Painel com preço anunciado, valor da firma, EBITDA da ABC Cargas e indicadores do terceiro trimestre de 2026 da Tegma.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111d"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#aa8451"/><stop offset="1" stop-color="#e4d17f"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".28"/></filter>
+  </defs>
+  <rect width="900" height="520" rx="24" fill="url(#bg)"/>
+  <text x="48" y="58" fill="#e4d17f" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">TGMA3 · LOGÍSTICA PESADA</text>
+  <text x="48" y="98" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800">ABC Cargas: comprar é só o primeiro passo</text>
+  <text x="48" y="128" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="16">Fechamento, integração, margem e caixa definirão a criação de valor.</text>
+  <g filter="url(#shadow)">
+    <rect x="48" y="162" width="250" height="150" rx="18" fill="#112f43" stroke="#31566d"/>
+    <text x="70" y="194" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PARTICIPAÇÃO</text>
+    <text x="70" y="242" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800">70%</text>
+    <text x="70" y="276" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">fechamento sujeito ao CADE</text>
+    <rect x="325" y="162" width="250" height="150" rx="18" fill="#112f43" stroke="#31566d"/>
+    <text x="347" y="194" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PREÇO ANUNCIADO</text>
+    <text x="347" y="242" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800">R$ 105 mi</text>
+    <text x="347" y="276" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">capital próprio + financiamento</text>
+    <rect x="602" y="162" width="250" height="150" rx="18" fill="#112f43" stroke="#31566d"/>
+    <text x="624" y="194" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">ABC CARGAS · 2025</text>
+    <text x="624" y="238" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">R$ 34,5 mi</text>
+    <text x="624" y="267" fill="#e4d17f" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">EBITDA · margem 18%</text>
+    <text x="624" y="292" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="13">dados não auditados</text>
+  </g>
+  <rect x="48" y="342" width="804" height="126" rx="18" fill="#091a28" stroke="#28485e"/>
+  <text x="70" y="375" fill="#e4d17f" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">TEGMA · 3T26</text>
+  <line x1="320" y1="390" x2="320" y2="447" stroke="#28485e"/>
+  <line x1="590" y1="390" x2="590" y2="447" stroke="#28485e"/>
+  <text x="70" y="414" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">Receita líquida</text>
+  <text x="70" y="444" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">R$ 760,6 mi</text>
+  <text x="345" y="414" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">Margem EBITDA</text>
+  <text x="345" y="444" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">17,1%</text>
+  <text x="615" y="414" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">Fluxo de caixa livre</text>
+  <text x="615" y="444" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">R$ 94,6 mi</text>
+  <rect x="48" y="486" width="804" height="4" rx="2" fill="url(#gold)"/>
+</svg>

@@ -1,12 +1,12 @@
 {
   "knownGaps": [],
-  "lastPost": "v2/blog/posts/2026-11-30-nvidia-nvda-receita-caixa-estoque-margem.html",
-  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (TIMS3, ITUB4, WEGE3, KLBN4 e ANIM3).",
+  "lastPost": "v2/blog/posts/2026-12-02-tgma3-abc-cargas-integracao-margem-caixa.html",
+  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (NVDA, INTU, WMT, ALL e UBER).",
   "owner": "IA em Loop",
-  "reading": "A edição de 30/11 analisa a NVIDIA no 3T FY27: receita de US$ 115,8 bi (+103% a/a), lucro líquido GAAP de US$ 65,3 bi e fluxo de caixa livre de aproximadamente US$ 43,8 bi. O contraponto está nos estoques de US$ 39,7 bi (+86% desde janeiro), na concentração de cerca de 93% da receita em Data Center, na margem bruta projetada de 71% a 72% e na investigação independente que continua após a reintegração de Jensen Huang ao cargo de CEO.",
+  "reading": "A edição de 02/12 analisa o acordo da Tegma para adquirir 70% da ABC Cargas por R$ 105 milhões. O negócio amplia a logística de veículos pesados e foi anunciado a aproximadamente 4,35x o EBITDA de 2025 da empresa-alvo, mas o fechamento depende do CADE e a criação de valor exige preservar margem, retorno sobre capital e conversão de caixa.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-stock-eua",
-    "leitura-de-resultado-de-semicondutores-e-inteligencia-artificial",
+    "estudo-educacional-de-acao-b3",
+    "leitura-de-aquisicao-e-integracao-logistica",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -19,16 +19,16 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "NVIDIA — resultados do 3T do ano fiscal de 2027, publicados em 17/11/2026",
-    "NVIDIA — informacoes financeiras suplementares do trimestre encerrado em 25/10/2026, arquivadas na SEC",
-    "NVIDIA — comunicado sobre a reintegracao de Jensen Huang e continuidade da investigacao independente, 23/11/2026"
+    "Tegma — fato relevante sobre a aquisicao de 70% da ABC Cargas, publicado em 27/11/2026",
+    "Tegma — divulgacao de resultados do 3T26, publicada em 04/11/2026",
+    "IA em Loop — ranking Magic Formula B3 de novembro de 2026"
   ],
-  "tickerOfTheDay": "NVDA",
-  "assetTypeOfTheDay": "stock_eua",
+  "tickerOfTheDay": "TGMA3",
+  "assetTypeOfTheDay": "acao_b3",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "pronto_para_publicacao_v2",
-  "editorialDate": "2026-11-30",
-  "dateModified": "2026-11-30",
-  "informationCutoff": "2026-11-30",
-  "updatedAt": "2026-11-30"
+  "editorialDate": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "informationCutoff": "2026-12-02",
+  "updatedAt": "2026-12-02"
 }

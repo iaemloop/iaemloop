@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "canonical_home": "/",
   "legacy_public": false,
   "routes": [
@@ -101,6 +101,7 @@
     "/v2/blog/posts/2026-11-25-analise-intuit-intu-resultado-1t-fy27-mailchimp.html",
     "/v2/blog/posts/2026-11-27-tims3-tim-3t26-torres-caixa-lucro.html",
     "/v2/blog/posts/2026-11-30-nvidia-nvda-receita-caixa-estoque-margem.html",
+    "/v2/blog/posts/2026-12-02-tgma3-abc-cargas-integracao-margem-caixa.html",
     "/v2/blog/posts/selic-caindo-juro-real-focus-2026.html",
     "/v2/index.html",
     "/v2/indicadores/bitcoin.html",
@@ -149,5 +150,5 @@
     "/ranking_magic_formula_dolarizada.html": "/v2/rankings/magic-formula-eua.html",
     "/watchlist_buffett_permanente_eua.html": "/v2/radar/watchlist-buffett-eua.html"
   },
-  "blog_posts": 98
+  "blog_posts": 99
 }
