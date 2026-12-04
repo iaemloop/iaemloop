@@ -1,12 +1,14 @@
 {
-  "knownGaps": [],
-  "lastPost": "v2/blog/posts/2026-12-02-tgma3-abc-cargas-integracao-margem-caixa.html",
-  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (NVDA, INTU, WMT, ALL e UBER).",
+  "knownGaps": [
+    "A contribuição adquirida da Informatica reduz a comparabilidade direta entre crescimento total e crescimento orgânico; a edição mantém os valores adquiridos separados quando divulgados."
+  ],
+  "lastPost": "v2/blog/posts/2026-12-04-salesforce-crm-agentforce-data360-informatica-caixa.html",
+  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (TGMA3, TIMS3, ITUB4, WEGE3 e KLBN4).",
   "owner": "IA em Loop",
-  "reading": "A edição de 02/12 analisa o acordo da Tegma para adquirir 70% da ABC Cargas por R$ 105 milhões. O negócio amplia a logística de veículos pesados e foi anunciado a aproximadamente 4,35x o EBITDA de 2025 da empresa-alvo, mas o fechamento depende do CADE e a criação de valor exige preservar margem, retorno sobre capital e conversão de caixa.",
+  "reading": "A edição de 04/12 analisa o 3T do ano fiscal de 2027 da Salesforce: receita recorde de US$ 11,63 bilhões, cRPO de US$ 33,6 bilhões e aceleração de assinatura e suporte excluindo a Informatica. O contraponto está na contribuição adquirida de US$ 470 milhões e na queda de 33% do fluxo de caixa livre trimestral.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-acao-b3",
-    "leitura-de-aquisicao-e-integracao-logistica",
+    "estudo-educacional-de-stock-eua",
+    "leitura-de-software-empresarial-inteligencia-artificial-e-integracao",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -19,16 +21,15 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Tegma — fato relevante sobre a aquisicao de 70% da ABC Cargas, publicado em 27/11/2026",
-    "Tegma — divulgacao de resultados do 3T26, publicada em 04/11/2026",
-    "IA em Loop — ranking Magic Formula B3 de novembro de 2026"
+    "Salesforce — resultados do 3T do ano fiscal de 2027, publicados em 02/12/2026",
+    "IA em Loop — Watchlist Buffett Permanente EUA, base publica vigente em dezembro de 2026"
   ],
-  "tickerOfTheDay": "TGMA3",
-  "assetTypeOfTheDay": "acao_b3",
+  "tickerOfTheDay": "CRM",
+  "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "pronto_para_publicacao_v2",
-  "editorialDate": "2026-12-02",
-  "dateModified": "2026-12-02",
-  "informationCutoff": "2026-12-02",
-  "updatedAt": "2026-12-02"
+  "editorialDate": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "informationCutoff": "2026-12-04",
+  "updatedAt": "2026-12-04"
 }

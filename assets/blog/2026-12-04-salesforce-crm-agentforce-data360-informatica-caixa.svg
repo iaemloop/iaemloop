@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Salesforce entrega receita recorde no terceiro trimestre do ano fiscal de 2027</title>
+  <desc id="desc">Painel com receita trimestral, obrigação de desempenho remanescente corrente, margem operacional e fluxo de caixa livre.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111d"/><stop offset="1" stop-color="#12344d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d9ff"/><stop offset="1" stop-color="#b7ff75"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".28"/></filter>
+  </defs>
+  <rect width="900" height="520" rx="24" fill="url(#bg)"/>
+  <text x="48" y="58" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">CRM · SOFTWARE EMPRESARIAL + IA</text>
+  <text x="48" y="98" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800">Receita recorde; caixa trimestral mais fraco</text>
+  <text x="48" y="128" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="16">Crescimento orgânico acelera, mas Informatica e caixa exigem leitura separada.</text>
+  <g filter="url(#shadow)">
+    <rect x="48" y="162" width="250" height="150" rx="18" fill="#112f43" stroke="#31566d"/>
+    <text x="70" y="194" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">RECEITA · 3T FY27</text>
+    <text x="70" y="242" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="800">US$ 11,63 bi</text>
+    <text x="70" y="278" fill="#b7ff75" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">+13% em um ano</text>
+    <rect x="325" y="162" width="250" height="150" rx="18" fill="#112f43" stroke="#31566d"/>
+    <text x="347" y="194" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">cRPO</text>
+    <text x="347" y="242" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="800">US$ 33,6 bi</text>
+    <text x="347" y="278" fill="#b7ff75" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">+14% em um ano</text>
+    <rect x="602" y="162" width="250" height="150" rx="18" fill="#112f43" stroke="#31566d"/>
+    <text x="624" y="194" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">INFORMATICA</text>
+    <text x="624" y="238" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="800">US$ 470 mi</text>
+    <text x="624" y="268" fill="#e4d17f" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">receita no trimestre</text>
+    <text x="624" y="292" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="13">contribuição adquirida</text>
+  </g>
+  <rect x="48" y="342" width="804" height="126" rx="18" fill="#091a28" stroke="#28485e"/>
+  <text x="70" y="375" fill="#6ee4ef" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">QUALIDADE DO RESULTADO</text>
+  <line x1="320" y1="390" x2="320" y2="447" stroke="#28485e"/>
+  <line x1="590" y1="390" x2="590" y2="447" stroke="#28485e"/>
+  <text x="70" y="414" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">Margem operacional GAAP</text>
+  <text x="70" y="444" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">22,8%</text>
+  <text x="345" y="414" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">Fluxo de caixa livre</text>
+  <text x="345" y="444" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">US$ 1,5 bi</text>
+  <text x="615" y="414" fill="#a9bdca" font-family="Inter,Arial,sans-serif" font-size="14">Variação do caixa livre</text>
+  <text x="615" y="444" fill="#ff9e9e" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">-33%</text>
+  <rect x="48" y="486" width="804" height="4" rx="2" fill="url(#accent)"/>
+</svg>
