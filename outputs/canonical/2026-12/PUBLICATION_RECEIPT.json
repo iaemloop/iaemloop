@@ -1,0 +1,25 @@
+{
+  "schema": "iaemloop-ranking-publication-receipt/v1",
+  "cycle": "2026-12",
+  "published": true,
+  "publication_commit": "cb5098fed9ad73ac88b0a05c4a4ec9574504b29d",
+  "publication_verified_at": "2026-12-10T15:05:32-03:00",
+  "source_manifest_sha256": "d1a3d27a7161d3b4538581cbd6f0204b34a2f4d29c49fa47a3e02fea17e9b476",
+  "source_zip_sha256": "61ba44d8506dee749c4be774b513e9882ed7864039a89d6537c92d65b0d3a9f8",
+  "counts": {
+    "besst_b3": 7,
+    "magic_b3": 20,
+    "besst_stocks": 20,
+    "magic_stocks": 20
+  },
+  "production_checks": {
+    "/v2/rankings/besst-buffett-b3.html": 7,
+    "/v2/rankings/magic-formula-b3.html": 20,
+    "/v2/rankings/besst-buffett-eua.html": 20,
+    "/v2/rankings/magic-formula-eua.html": 20,
+    "stale_ttm_ppg_absent": true,
+    "replacement_amgn_present": true,
+    "public_custody_guard": "OK"
+  },
+  "investment_orders": false
+}
