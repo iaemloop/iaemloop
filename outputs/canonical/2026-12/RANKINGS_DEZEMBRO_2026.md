@@ -1,6 +1,6 @@
 # Rankings IA em Loop — dezembro de 2026
 
-Gerado em 2026-12-10T14:30:51-03:00. Corte econômico: 2026-11-30. Ranking quantitativo mensal; diligência de aporte, alocação e execução são gates separados.
+Gerado em 2026-12-10T14:53:52-03:00. Corte econômico: 2026-11-30. Ranking quantitativo mensal; diligência de aporte, alocação e execução são gates separados.
 
 ## 1. BESST & Buffett Ações — 7 empresas
 1. **BBDC4** — BRADESCO    PN      N1 — Banco comercial e serviços financeiros — score 77.98; DY 10.12%; P/VPA 0.89
@@ -58,24 +58,24 @@ Gerado em 2026-12-10T14:30:51-03:00. Corte econômico: 2026-11-30. Ranking quant
 ## 4. Magic Formula Stocks — 20 empresas
 1. **CTSH** — Cognizant Technology Solutions  — Information Technology Services — ROC 87.87%; EBIT/EV 12.13%; soma 26
 2. **LULU** — lululemon athletica inc. — Apparel Retail — ROC 70.66%; EBIT/EV 19.18%; soma 29
-3. **NTAP** — NetApp, Inc. — Software - Infrastructure — ROC 250.54%; EBIT/EV 5.33%; soma 36
-4. **CDW** — CDW Corporation — Information Technology Services — ROC 86.00%; EBIT/EV 6.43%; soma 39
-5. **EXPD** — Expeditors International of Was — Integrated Freight & Logistics — ROC 130.77%; EBIT/EV 5.45%; soma 42
-6. **MKC** — McCormick & Company, Incorporat — Packaged Foods — ROC 100.04%; EBIT/EV 5.85%; soma 42
-7. **NVDA** — NVIDIA Corporation — Semiconductors — ROC 134.19%; EBIT/EV 5.35%; soma 43
-8. **AOS** — A.O. Smith Corporation — Specialty Industrial Machinery — ROC 68.59%; EBIT/EV 7.17%; soma 43
-9. **RMD** — ResMed Inc. — Medical Instruments & Supplies — ROC 97.80%; EBIT/EV 5.73%; soma 44
-10. **ALGN** — Align Technology, Inc. — Medical Instruments & Supplies — ROC 77.48%; EBIT/EV 6.05%; soma 44
-11. **LMT** — Lockheed Martin Corporation — Aerospace & Defense — ROC 77.47%; EBIT/EV 5.99%; soma 46
-12. **ALLE** — Allegion plc — Security & Protection Services — ROC 116.65%; EBIT/EV 5.32%; soma 47
-13. **ZBRA** — Zebra Technologies Corporation — Communication Equipment — ROC 179.88%; EBIT/EV 4.56%; soma 52
-14. **HSY** — The Hershey Company — Confectioners — ROC 63.65%; EBIT/EV 6.33%; soma 53
-15. **ROST** — Ross Stores, Inc. — Apparel Retail — ROC 107.57%; EBIT/EV 5.08%; soma 56
-16. **DIS** — Walt Disney Company (The) — Entertainment — ROC 53.10%; EBIT/EV 7.46%; soma 58
-17. **TDG** — Transdigm Group Incorporated — Aerospace & Defense — ROC 102.06%; EBIT/EV 4.99%; soma 59
-18. **XYL** — Xylem Inc. — Specialty Industrial Machinery — ROC 64.26%; EBIT/EV 5.55%; soma 59
-19. **PPG** — PPG Industries, Inc. — Specialty Chemicals — ROC 50.14%; EBIT/EV 8.48%; soma 60
-20. **TPL** — Texas Pacific Land Corporation — Oil & Gas E&P — ROC 267.53%; EBIT/EV 4.04%; soma 63
+3. **NTAP** — NetApp, Inc. — Software - Infrastructure — ROC 250.54%; EBIT/EV 5.33%; soma 35
+4. **CDW** — CDW Corporation — Information Technology Services — ROC 86.00%; EBIT/EV 6.43%; soma 38
+5. **EXPD** — Expeditors International of Was — Integrated Freight & Logistics — ROC 130.77%; EBIT/EV 5.45%; soma 41
+6. **MKC** — McCormick & Company, Incorporat — Packaged Foods — ROC 100.04%; EBIT/EV 5.85%; soma 41
+7. **NVDA** — NVIDIA Corporation — Semiconductors — ROC 134.19%; EBIT/EV 5.35%; soma 42
+8. **AOS** — A.O. Smith Corporation — Specialty Industrial Machinery — ROC 68.59%; EBIT/EV 7.17%; soma 42
+9. **RMD** — ResMed Inc. — Medical Instruments & Supplies — ROC 97.80%; EBIT/EV 5.73%; soma 43
+10. **ALGN** — Align Technology, Inc. — Medical Instruments & Supplies — ROC 77.48%; EBIT/EV 6.05%; soma 43
+11. **LMT** — Lockheed Martin Corporation — Aerospace & Defense — ROC 77.47%; EBIT/EV 5.99%; soma 45
+12. **ALLE** — Allegion plc — Security & Protection Services — ROC 116.65%; EBIT/EV 5.32%; soma 46
+13. **ZBRA** — Zebra Technologies Corporation — Communication Equipment — ROC 179.88%; EBIT/EV 4.56%; soma 51
+14. **HSY** — The Hershey Company — Confectioners — ROC 63.65%; EBIT/EV 6.33%; soma 52
+15. **ROST** — Ross Stores, Inc. — Apparel Retail — ROC 107.57%; EBIT/EV 5.08%; soma 55
+16. **DIS** — Walt Disney Company (The) — Entertainment — ROC 53.10%; EBIT/EV 7.46%; soma 57
+17. **TDG** — Transdigm Group Incorporated — Aerospace & Defense — ROC 102.06%; EBIT/EV 4.99%; soma 58
+18. **XYL** — Xylem Inc. — Specialty Industrial Machinery — ROC 64.26%; EBIT/EV 5.55%; soma 58
+19. **TPL** — Texas Pacific Land Corporation — Oil & Gas E&P — ROC 267.53%; EBIT/EV 4.04%; soma 62
+20. **AMGN** — Amgen Inc. — Drug Manufacturers - General — ROC 136.71%; EBIT/EV 4.27%; soma 64
 
 ## Limites
 Estes rankings concluem a camada quantitativa mensal. Não constituem recomendação automática, ordem, remessa, câmbio ou autorização de aporte. O Risk Gate e a diligência de cada candidato permanecem obrigatórios antes de qualquer plano executável.

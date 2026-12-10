@@ -1,6 +1,6 @@
 {
   "schema": "iaemloop-four-rankings/v2",
-  "generated_at": "2026-12-10T14:30:51-03:00",
+  "generated_at": "2026-12-10T14:53:52-03:00",
   "cycle": "2026-12",
   "cutoff": "2026-11-30",
   "status": "VALIDADO_QUANTITATIVO",
@@ -20,7 +20,7 @@
     "sec_companyfacts_requested": 388,
     "sec_companyfacts_ok": 388,
     "sec_companyfacts_failed": 0,
-    "magic_stocks_eligible_before_top20": 105
+    "magic_stocks_eligible_before_top20": 104
   },
   "invariants": [
     "quatro famílias geradas",
@@ -49,13 +49,13 @@
       "rows": 20
     },
     "04_magic_formula_stocks_2026-12.csv": {
-      "sha256": "11dba55f6e1314994afb7ed2c49c70cb3a5a416a7dcdbdaf2d00a6dd293d7bdb",
-      "bytes": 5859,
+      "sha256": "e49ca4721da719c1754bec528e159fd1271851497a0d085f118c2c961f6cc303",
+      "bytes": 5860,
       "rows": 20
     },
     "RANKINGS_DEZEMBRO_2026.md": {
-      "sha256": "8bcab855b88b7fdaee6723537d8af5a57799cd174ffb3d28efc5aaa00129e3fc",
-      "bytes": 8072,
+      "sha256": "8fd791cc1a762d9e4658de1df3ea00cdfbc0346d2bf0e591220a3a1e66a74325",
+      "bytes": 8073,
       "rows": null
     }
   }
