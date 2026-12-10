@@ -1,0 +1,8 @@
+rank,ticker,empresa,atividade_economica,preco_brl,dividend_yield_pct,p_vpa,p_l,market_cap_brl,liquidez_media_brl,anos_com_dividendos,anos_listado_min,score,risk_gate_status,fonte,data_base
+1,BBDC4,BRADESCO    PN      N1,Banco comercial e serviços financeiros,14.92,10.12,0.89,6.51,167057000000.0,1295110000.0,19,20.0,77.9793,PENDENTE_DILIGENCIA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30
+2,PETR4,PETROBRAS   PN  ATZ N2,Petróleo e gás integrado,41.81,8.72,1.07,3.84,538878000000.0,2753920000.0,19,20.0,75.4575,PENDENTE_DILIGENCIA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30
+3,BBAS3,BRASIL      ON      NM,Banco comercial e serviços financeiros,16.32,3.5,0.52,7.38,93527200000.0,1199540000.0,19,20.0,69.6647,BLOQUEADO_PARA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30
+4,SANB11,SANTANDER BRUNT EJ,Banco comercial e serviços financeiros,27.7,7.84,1.04,7.42,103855000000.0,163268000.0,17,20.0,69.2121,PENDENTE_DILIGENCIA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30
+5,GGBR4,GERDAU      PN      N1,Siderurgia e produção de aço,25.06,3.41,0.91,18.28,49562200000.0,333528000.0,27,20.0,62.7458,PENDENTE_DILIGENCIA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30
+6,VALE3,VALE        ON      NM,Mineração de minério de ferro e metais básicos,57.25,9.8,1.3,116.15,254142000000.0,1842040000.0,18,20.0,56.8254,PENDENTE_DILIGENCIA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30
+7,VIVT3,TELEF BRASILON  EJ,Telecomunicações,35.19,7.0,1.7,15.84,113542000000.0,248670000.0,18,20.0,49.3558,PENDENTE_DILIGENCIA_APORTE,Fundamentus 03/12/2026 + coorte perene/histórico IA em Loop,2026-11-30

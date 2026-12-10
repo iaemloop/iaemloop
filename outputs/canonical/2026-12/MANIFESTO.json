@@ -1,0 +1,62 @@
+{
+  "schema": "iaemloop-four-rankings/v2",
+  "generated_at": "2026-12-10T14:30:51-03:00",
+  "cycle": "2026-12",
+  "cutoff": "2026-11-30",
+  "status": "VALIDADO_QUANTITATIVO",
+  "published": false,
+  "investment_orders": false,
+  "counts": {
+    "besst_b3": 7,
+    "magic_b3": 20,
+    "besst_stocks": 20,
+    "magic_stocks": 20
+  },
+  "coverage": {
+    "b3_desktop": 998,
+    "b3_mobile": 998,
+    "us_fundamentals_success": 520,
+    "us_failures": 1,
+    "sec_companyfacts_requested": 388,
+    "sec_companyfacts_ok": 388,
+    "sec_companyfacts_failed": 0,
+    "magic_stocks_eligible_before_top20": 105
+  },
+  "invariants": [
+    "quatro famílias geradas",
+    "BESST B3 sem varejo e sem quota artificial",
+    "uma classe por emissor B3",
+    "Magic B3 exclui financeiros/seguradoras/utilities/BDRs",
+    "BESST Stocks filtra atividades perenes/essenciais",
+    "Magic Stocks usa EBIT/EV e capital operacional com filings recebidos até o corte",
+    "sem rótulos genéricos proibidos"
+  ],
+  "sec_failures": [],
+  "files": {
+    "01_besst_buffett_b3_2026-12.csv": {
+      "sha256": "0c28da38dcf353fdbe266638ac37f8ed8d3e10a3f9cd2683c1cc6aead916ec6e",
+      "bytes": 1796,
+      "rows": 7
+    },
+    "02_magic_formula_b3_2026-12.csv": {
+      "sha256": "1d923ea8186a3850135960fbd54becbf480ef101228103c1eee9e920d8e1f2ce",
+      "bytes": 3499,
+      "rows": 20
+    },
+    "03_besst_buffett_stocks_2026-12.csv": {
+      "sha256": "7e0144829a8cdfbf335f18d1dbc3bfe1b8bb4fc10acbd1d2c838e3f8b6e96824",
+      "bytes": 4130,
+      "rows": 20
+    },
+    "04_magic_formula_stocks_2026-12.csv": {
+      "sha256": "11dba55f6e1314994afb7ed2c49c70cb3a5a416a7dcdbdaf2d00a6dd293d7bdb",
+      "bytes": 5859,
+      "rows": 20
+    },
+    "RANKINGS_DEZEMBRO_2026.md": {
+      "sha256": "8bcab855b88b7fdaee6723537d8af5a57799cd174ffb3d28efc5aaa00129e3fc",
+      "bytes": 8072,
+      "rows": null
+    }
+  }
+}

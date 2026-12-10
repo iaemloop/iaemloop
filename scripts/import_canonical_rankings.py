@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 B3_SECTOR = {
     "BBDC4": ("Financial Services", "Banks - Regional"),
+    "BBAS3": ("Financial Services", "Banks - Regional"),
     "PETR4": ("Energy", "Oil & Gas Integrated"),
     "SANB11": ("Financial Services", "Banks - Regional"),
     "GGBR4": ("Basic Materials", "Steel"),

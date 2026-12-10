@@ -112,12 +112,17 @@ assert '51,65' not in text and '+15%' not in text and '2 ações' not in text
 assert not module.public_text('Carteiras brasileiras reais, preço médio R$ 51,65.')
 print('V2_DISCLOSURE_AND_RETENTION_REGRESSIONS_OK')
 
-for name in ('besst-buffett-eua', 'magic-formula-eua'):
+months_pt = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
+             'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
+for name, kind in (('besst-buffett-eua', 'besst_buffett_eua'), ('magic-formula-eua', 'magic_formula_eua')):
     page = BeautifulSoup((ROOT / f'v2/rankings/historico/{name}.html').read_text(), 'html.parser')
     assert not page.select('.kpis,.portfolio-v31-title'), name
     tabs = page.select('.v2-history-tabs button')
     assert len(tabs) >= 5, (name, len(tabs))
-    assert tabs[0].get_text(' ', strip=True) == 'Novembro/2026', name
+    meta = json.loads((ROOT / f'outputs/{kind}_latest.json').read_text())['meta']
+    year, month = meta['month'].split('-')
+    expected_label = f'{months_pt[int(month) - 1]}/{year}'
+    assert tabs[0].get_text(' ', strip=True) == expected_label, (name, tabs[0].get_text(' ', strip=True), expected_label)
 fgc = BeautifulSoup((ROOT / 'v2/rankings/renda-fixa-fgc.html').read_text(), 'html.parser')
 assert fgc.select_one('script[src^="/js/v2/fgc.js?"]')
 assert not fgc.select('script[src^="/scripts/fgc-dynamic.js"]')

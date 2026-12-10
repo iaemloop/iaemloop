@@ -1,0 +1,21 @@
+pos,ticker,setor,roic,ey,ev_ebit,dy,score
+1,LREN3,"Varejo de moda, vestuário e calçados",0.23790000,0.43668122,2.29,-,8
+2,PETR4,Petróleo e gás integrado,0.21410000,0.31347962,3.19,-,17
+3,ASAI3,Atacarejo alimentar,0.22670000,0.27100271,3.69,-,18
+4,CURY3,Incorporação residencial,0.40160000,0.21413276,4.67,-,21
+5,UGPA3,Distribuição de combustíveis e GLP,0.24870000,0.21834061,4.58,-,23
+6,SEER3,Educação superior privada,0.17500000,0.27173913,3.68,-,26
+7,LEVE3,Autopeças e componentes de motores,0.34460000,0.17730496,5.64,-,32
+8,CEAB3,Varejo de moda e vestuário,0.14700000,0.35211268,2.84,-,35
+9,TEND3,Incorporação residencial,0.14000000,0.37037037,2.70,-,35
+10,VBBR3,Distribuição de combustíveis e lubrificantes,0.20720000,0.20202020,4.95,-,37
+11,VLID3,Identidade digital e meios de pagamento,0.15490000,0.25380711,3.94,-,38
+12,VALE3,Mineração de minério de ferro e metais básicos,0.16530000,0.20366599,4.91,-,42
+13,TGMA3,Logística de veículos automotores,0.27770000,0.15576324,6.42,-,43
+14,VTRU3,Educação superior digital,0.15210000,0.24875622,4.02,-,43
+15,ANIM3,Educação superior privada,0.15180000,0.25125628,3.98,-,43
+16,PGMN3,Varejo farmacêutico,0.12720000,0.27247956,3.67,-,46
+17,POMO4,Fabricação de carrocerias de ônibus,0.15930000,0.19455253,5.14,-,50
+18,CSED3,Educação superior privada,0.12610000,0.26178010,3.82,-,50
+19,TFCO4,Vestuário esportivo e artigos de corrida,0.25940000,0.14245014,7.02,-,51
+20,VULC3,Calçados e artigos esportivos,0.17290000,0.16806723,5.95,-,52

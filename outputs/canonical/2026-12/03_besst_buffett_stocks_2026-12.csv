@@ -1,0 +1,21 @@
+rank,ticker,empresa,atividade_economica,setor,preco_usd,market_cap_usd,p_l,p_vpa,roe_pct,dividend_yield_pct,score,fonte,data_base
+1,MU,"Micron Technology, Inc.",Semiconductors,Technology,690.46,783626731520.0,9.289116,5.6433187,88.26,0.08689858934623293,69.7397,yfinance_info; universo mensal IA em Loop,2026-12-01
+2,WDC,Western Digital Corporation,Computer Hardware,Technology,321.63,120393596928.0,11.313049,12.867773,129.596,0.21764138917389547,69.2634,yfinance_info; universo mensal IA em Loop,2026-12-01
+3,NVDA,NVIDIA Corporation,Semiconductors,Technology,152.55,3683624943616.0,16.385607,13.790454,117.364,0.6555227794165847,68.5687,yfinance_info; universo mensal IA em Loop,2026-12-01
+4,FIX,"Comfort Systems USA, Inc.",Engineering & Construction,Industrials,1153.02,40339447808.0,24.90324,12.077682,58.608000000000004,0.3469150578480859,68.3048,yfinance_info; universo mensal IA em Loop,2026-12-01
+5,GEV,GE Vernova Inc.,Specialty Industrial Machinery,Industrials,776.26,205458227200.0,20.379627,18.0513,93.03500700000001,0.2576456341947286,67.2456,yfinance_info; universo mensal IA em Loop,2026-12-01
+6,QCOM,QUALCOMM Incorporated,Semiconductors,Technology,170.73,182681092096.0,13.443307,6.020311,52.814996,2.155450125929831,67.2198,yfinance_info; universo mensal IA em Loop,2026-12-01
+7,VLO,Valero Energy Corporation,Oil & Gas Refining & Marketing,Energy,339.65,94723088384.0,7.7245846,3.3861384,46.872002,1.413219490652142,66.7314,yfinance_info; universo mensal IA em Loop,2026-12-01
+8,AMP,"Ameriprise Financial, Inc.",Asset Management,Financial Services,504.38,43786473472.0,11.311505,8.585629,71.976,1.3481898568539592,66.6562,yfinance_info; universo mensal IA em Loop,2026-12-01
+9,LRCX,Lam Research Corporation,Semiconductor Equipment & Materials,Technology,198.08,247435788288.0,29.520119,17.790552,70.12,0.6663974151857834,65.9476,yfinance_info; universo mensal IA em Loop,2026-12-01
+10,MPC,Marathon Petroleum Corporation,Oil & Gas Refining & Marketing,Energy,371.64,101190983680.0,7.3635826,4.4035263,60.46,1.1839414487138091,65.8093,yfinance_info; universo mensal IA em Loop,2026-12-01
+11,STX,Seagate Technology Holdings PLC,Computer Hardware,Technology,563.59,129378344960.0,29.553751,37.492683,259.35102,0.539399208644582,64.0659,yfinance_info; universo mensal IA em Loop,2026-12-01
+12,LII,"Lennox International, Inc.",Building Products & Equipment,Industrials,349.1,11942163456.0,15.789235,9.068239,62.824000000000005,1.558292752792896,63.6256,yfinance_info; universo mensal IA em Loop,2026-12-01
+13,GWW,"W.W. Grainger, Inc.",Industrial Distribution,Industrials,1432.43,67057991680.0,31.475063,15.471514,52.327996,0.6953219354523432,63.5642,yfinance_info; universo mensal IA em Loop,2026-12-01
+14,GOOG,Alphabet Inc.,Internet Content & Information,Communication Services,291.78,3587143106560.0,15.236554,5.4389887,44.285999999999994,0.30159709370073345,63.5583,yfinance_info; universo mensal IA em Loop,2026-12-01
+15,TER,"Teradyne, Inc.",Semiconductor Equipment & Materials,Technology,236.6,36939116544.0,27.195404,10.017783,42.723998,0.21978021978021978,63.2846,yfinance_info; universo mensal IA em Loop,2026-12-01
+16,ZTS,Zoetis Inc.,Drug Manufacturers - Specialty & Generic,Healthcare,81.35,33053818880.0,13.835033,10.035776,57.626,2.606023355869699,63.2314,yfinance_info; universo mensal IA em Loop,2026-12-01
+17,V,Visa Inc.,Credit Services,Financial Services,428.75,799961776128.0,34.801136,22.369177,63.507000000000005,0.7276967930029155,63.2087,yfinance_info; universo mensal IA em Loop,2026-12-01
+18,KLAC,KLA Corporation,Semiconductor Equipment & Materials,Technology,145.97,190193434624.0,31.801743,29.164835,91.38199999999999,0.6302664931150236,63.0933,yfinance_info; universo mensal IA em Loop,2026-12-01
+19,HPQ,HP Inc.,Computer Hardware,Technology,30.66,27648911360.0,11.883721,52.59005,2679.5582,4.044357469015003,63.0571,yfinance_info; universo mensal IA em Loop,2026-12-01
+20,VRT,"Vertiv Holdings, LLC",Electrical Equipment & Parts,Industrials,187.74,72291246080.0,35.09159,13.137859,46.567002,0.1544689464152551,62.8438,yfinance_info; universo mensal IA em Loop,2026-12-01
