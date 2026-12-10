@@ -2,10 +2,10 @@
   "knownGaps": [
     "A contribuição adquirida da Informatica reduz a comparabilidade direta entre crescimento total e crescimento orgânico; a edição mantém os valores adquiridos separados quando divulgados."
   ],
-  "lastPost": "v2/blog/posts/2026-12-04-salesforce-crm-agentforce-data360-informatica-caixa.html",
-  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial, respeitando a sequência B3 ↔ EUA; evitar empresas já recentes (TGMA3, TIMS3, ITUB4, WEGE3 e KLBN4).",
+  "lastPost": "v2/blog/posts/2026-12-09-broadcom-avgo-exposicao-ia-caixa.html",
+  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de PETR4 e AVGO e verificar novos fatos primários.",
   "owner": "IA em Loop",
-  "reading": "A edição de 04/12 analisa o 3T do ano fiscal de 2027 da Salesforce: receita recorde de US$ 11,63 bilhões, cRPO de US$ 33,6 bilhões e aceleração de assinatura e suporte excluindo a Informatica. O contraponto está na contribuição adquirida de US$ 470 milhões e na queda de 33% do fluxo de caixa livre trimestral.",
+  "reading": "Backfill publicado em 10/12: PETR4 (07/12) distingue capacidade futura e geração de caixa; Broadcom (09/12) aborda crescimento, receita de semicondutores para IA sem inferir participação não reconciliada, medidas GAAP/non-GAAP, caixa e dívida.",
   "requiredDailyOutputs": [
     "estudo-educacional-de-stock-eua",
     "leitura-de-software-empresarial-inteligencia-artificial-e-integracao",
@@ -21,15 +21,15 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Salesforce — resultados do 3T do ano fiscal de 2027, publicados em 02/12/2026",
-    "IA em Loop — Watchlist Buffett Permanente EUA, base publica vigente em dezembro de 2026"
+    "Agência Petrobras: comunicados oficiais de 30/09 a 07/12/2026 sobre P-80, Revap, resultados 3T26, plano 2027–2031 e remuneração aos acionistas",
+    "Broadcom Inc.: Form 8-K e Exhibit 99.1 protocolados na SEC em 09/12/2026"
   ],
-  "tickerOfTheDay": "CRM",
+  "tickerOfTheDay": "AVGO",
   "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
-  "draftStatus": "pronto_para_publicacao_v2",
-  "editorialDate": "2026-12-04",
-  "dateModified": "2026-12-04",
-  "informationCutoff": "2026-12-04",
-  "updatedAt": "2026-12-04"
+  "draftStatus": "publicado_v2",
+  "editorialDate": "2026-12-09",
+  "dateModified": "2026-12-10",
+  "informationCutoff": "2026-12-09",
+  "updatedAt": "2026-12-10"
 }
