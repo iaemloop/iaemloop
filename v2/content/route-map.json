@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "canonical_home": "/",
   "legacy_public": false,
   "routes": [
@@ -105,6 +105,7 @@
     "/v2/blog/posts/2026-12-04-salesforce-crm-agentforce-data360-informatica-caixa.html",
     "/v2/blog/posts/2026-12-07-petrobras-petr4-p80-revap-dividendos.html",
     "/v2/blog/posts/2026-12-09-broadcom-avgo-exposicao-ia-caixa.html",
+    "/v2/blog/posts/2026-12-11-vivt3-fibra-escala-caixa-d2d.html",
     "/v2/blog/posts/selic-caindo-juro-real-focus-2026.html",
     "/v2/index.html",
     "/v2/indicadores/bitcoin.html",
@@ -153,5 +154,5 @@
     "/ranking_magic_formula_dolarizada.html": "/v2/rankings/magic-formula-eua.html",
     "/watchlist_buffett_permanente_eua.html": "/v2/radar/watchlist-buffett-eua.html"
   },
-  "blog_posts": 102
+  "blog_posts": 103
 }

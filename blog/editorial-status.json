@@ -1,14 +1,15 @@
 {
   "knownGaps": [
-    "A contribuição adquirida da Informatica reduz a comparabilidade direta entre crescimento total e crescimento orgânico; a edição mantém os valores adquiridos separados quando divulgados."
+    "A central de resultados consultada confirma os indicadores operacionais do 3T26, mas o artigo não atribui fluxo de caixa livre específico sem reconciliação integral das demonstrações e definições da companhia.",
+    "O sandbox D2D não divulga economia específica para VIVT3: parceiro, preço, investimento, capacidade, divisão de receita e retorno permanecem não demonstrados."
   ],
-  "lastPost": "v2/blog/posts/2026-12-09-broadcom-avgo-exposicao-ia-caixa.html",
-  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de PETR4 e AVGO e verificar novos fatos primários.",
+  "lastPost": "v2/blog/posts/2026-12-11-vivt3-fibra-escala-caixa-d2d.html",
+  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial; evitar repetição imediata de VIVT3, AVGO e PETR4 e priorizar fato primário novo.",
   "owner": "IA em Loop",
-  "reading": "Backfill publicado em 10/12: PETR4 (07/12) distingue capacidade futura e geração de caixa; Broadcom (09/12) aborda crescimento, receita de semicondutores para IA sem inferir participação não reconciliada, medidas GAAP/non-GAAP, caixa e dívida.",
+  "reading": "VIVT3 no 3T26: receita, EBITDA, base de clientes e cobertura de fibra cresceram; escala física não substitui conversão em caixa e retorno sobre o capital. D2D permanece opcionalidade regulatória, não lucro contratado.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-stock-eua",
-    "leitura-de-software-empresarial-inteligencia-artificial-e-integracao",
+    "estudo-educacional-de-acao-b3",
+    "leitura-de-telecomunicacoes-investimento-e-caixa",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -21,15 +22,15 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Agência Petrobras: comunicados oficiais de 30/09 a 07/12/2026 sobre P-80, Revap, resultados 3T26, plano 2027–2031 e remuneração aos acionistas",
-    "Broadcom Inc.: Form 8-K e Exhibit 99.1 protocolados na SEC em 09/12/2026"
+    "Telefônica Brasil RI: Central de Resultados e perfil corporativo para os indicadores do 3T26",
+    "Anatel: sandbox regulatório e Ato nº 10.902/2026 para conectividade direta ao dispositivo"
   ],
-  "tickerOfTheDay": "AVGO",
-  "assetTypeOfTheDay": "stock_eua",
+  "tickerOfTheDay": "VIVT3",
+  "assetTypeOfTheDay": "acao_b3",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-09",
-  "dateModified": "2026-12-10",
-  "informationCutoff": "2026-12-09",
-  "updatedAt": "2026-12-10"
+  "editorialDate": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "informationCutoff": "2026-12-11",
+  "updatedAt": "2026-12-11"
 }
