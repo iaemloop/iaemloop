@@ -1,15 +1,15 @@
 {
   "knownGaps": [
-    "A central de resultados consultada confirma os indicadores operacionais do 3T26, mas o artigo não atribui fluxo de caixa livre específico sem reconciliação integral das demonstrações e definições da companhia.",
-    "O sandbox D2D não divulga economia específica para VIVT3: parceiro, preço, investimento, capacidade, divisão de receita e retorno permanecem não demonstrados."
+    "A companhia identifica US$ 0,73 por ação em benefícios específicos, mas não apresenta no comunicado uma medida oficial de lucro ajustado que simplesmente exclua essa soma.",
+    "A diferença entre caixa operacional e compras de imobilizado é usada apenas como ponte analítica e não como fluxo de caixa livre padronizado pela companhia."
   ],
-  "lastPost": "v2/blog/posts/2026-12-11-vivt3-fibra-escala-caixa-d2d.html",
-  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial; evitar repetição imediata de VIVT3, AVGO e PETR4 e priorizar fato primário novo.",
+  "lastPost": "v2/blog/posts/2026-12-14-costco-cost-vendas-membros-caixa.html",
+  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de COST, VIVT3, AVGO e PETR4 e priorizar fato primário novo.",
   "owner": "IA em Loop",
-  "reading": "VIVT3 no 3T26: receita, EBITDA, base de clientes e cobertura de fibra cresceram; escala física não substitui conversão em caixa e retorno sobre o capital. D2D permanece opcionalidade regulatória, não lucro contratado.",
+  "reading": "Costco no 1T fiscal de 2027: vendas, mensalidades, margem e caixa operacional cresceram, mas benefícios identificados elevaram o lucro por ação e o investimento em imobilizado avançou mais rapidamente.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-acao-b3",
-    "leitura-de-telecomunicacoes-investimento-e-caixa",
+    "estudo-educacional-de-stock-eua",
+    "leitura-de-varejo-recorrencia-margem-e-caixa",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -22,15 +22,15 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Telefônica Brasil RI: Central de Resultados e perfil corporativo para os indicadores do 3T26",
-    "Anatel: sandbox regulatório e Ato nº 10.902/2026 para conectividade direta ao dispositivo"
+    "Costco Wholesale RI: resultados operacionais do primeiro trimestre fiscal de 2027, divulgados em 10/12/2026",
+    "SEC EDGAR: Form 8-K da Costco protocolado em 10/12/2026"
   ],
-  "tickerOfTheDay": "VIVT3",
-  "assetTypeOfTheDay": "acao_b3",
+  "tickerOfTheDay": "COST",
+  "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-11",
-  "dateModified": "2026-12-11",
-  "informationCutoff": "2026-12-11",
-  "updatedAt": "2026-12-11"
+  "editorialDate": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "informationCutoff": "2026-12-14",
+  "updatedAt": "2026-12-14"
 }
