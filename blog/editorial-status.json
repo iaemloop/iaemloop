@@ -1,15 +1,15 @@
 {
   "knownGaps": [
-    "A companhia identifica US$ 0,73 por ação em benefícios específicos, mas não apresenta no comunicado uma medida oficial de lucro ajustado que simplesmente exclua essa soma.",
-    "A diferença entre caixa operacional e compras de imobilizado é usada apenas como ponte analítica e não como fluxo de caixa livre padronizado pela companhia."
+    "A liderança de LREN3 na Magic Formula B3 é uma fotografia quantitativa com data-base em 30/11/2026 e não demonstra, isoladamente, estabilidade futura do lucro operacional.",
+    "A integração ao Muse e a receita influenciada por recomendações não comprovam receita incremental, margem ou retorno específicos da inteligência artificial."
   ],
-  "lastPost": "v2/blog/posts/2026-12-14-costco-cost-vendas-membros-caixa.html",
-  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de COST, VIVT3, AVGO e PETR4 e priorizar fato primário novo.",
+  "lastPost": "v2/blog/posts/2026-12-16-lren3-ranking-vendas-ia-conversao.html",
+  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial; evitar repetição imediata de LREN3, COST, VIVT3 e AVGO e priorizar fato primário novo.",
   "owner": "IA em Loop",
-  "reading": "Costco no 1T fiscal de 2027: vendas, mensalidades, margem e caixa operacional cresceram, mas benefícios identificados elevaram o lucro por ação e o investimento em imobilizado avançou mais rapidamente.",
+  "reading": "LREN3 lidera a Magic Formula B3 de dezembro, mas o 3T26 trouxe vendas mesmas lojas negativas e retirada das projeções; a tese exige recuperação de conversão, produtividade, margem e caixa.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-stock-eua",
-    "leitura-de-varejo-recorrencia-margem-e-caixa",
+    "estudo-educacional-de-acao-b3",
+    "leitura-de-varejo-conversao-margem-e-caixa",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -22,15 +22,17 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Costco Wholesale RI: resultados operacionais do primeiro trimestre fiscal de 2027, divulgados em 10/12/2026",
-    "SEC EDGAR: Form 8-K da Costco protocolado em 10/12/2026"
+    "Lojas Renner/CVM: resultados do terceiro trimestre de 2026, divulgados em 05/11/2026",
+    "Lojas Renner: integração ao Muse da Meta, publicada em 04/12/2026",
+    "Banco Central do Brasil: ata da 283ª reunião do Copom, publicada em 15/12/2026",
+    "IA em Loop: Magic Formula B3 de dezembro de 2026, data-base 30/11/2026"
   ],
-  "tickerOfTheDay": "COST",
-  "assetTypeOfTheDay": "stock_eua",
+  "tickerOfTheDay": "LREN3",
+  "assetTypeOfTheDay": "acao_b3",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-14",
-  "dateModified": "2026-12-14",
-  "informationCutoff": "2026-12-14",
-  "updatedAt": "2026-12-14"
+  "editorialDate": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "informationCutoff": "2026-12-16",
+  "updatedAt": "2026-12-16"
 }
