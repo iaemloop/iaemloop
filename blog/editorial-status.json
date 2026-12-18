@@ -1,15 +1,15 @@
 {
   "knownGaps": [
-    "A liderança de LREN3 na Magic Formula B3 é uma fotografia quantitativa com data-base em 30/11/2026 e não demonstra, isoladamente, estabilidade futura do lucro operacional.",
-    "A integração ao Muse e a receita influenciada por recomendações não comprovam receita incremental, margem ou retorno específicos da inteligência artificial."
+    "A produção de HBM para 2027 está vendida com preço e volume definidos, mas essa visibilidade não garante margens permanentes nem elimina riscos de concentração, tecnologia e contraparte.",
+    "O ranking BESST & Buffett Stocks usa fotografia de 01/12/2026 anterior ao balanço de 17/12/2026 e não representa valuation contemporâneo pós-resultado."
   ],
-  "lastPost": "v2/blog/posts/2026-12-16-lren3-ranking-vendas-ia-conversao.html",
-  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial; evitar repetição imediata de LREN3, COST, VIVT3 e AVGO e priorizar fato primário novo.",
+  "lastPost": "v2/blog/posts/2026-12-18-micron-mu-hbm-caixa-capex.html",
+  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de MU, LREN3, COST e VIVT3 e priorizar fato primário novo.",
   "owner": "IA em Loop",
-  "reading": "LREN3 lidera a Magic Formula B3 de dezembro, mas o 3T26 trouxe vendas mesmas lojas negativas e retirada das projeções; a tese exige recuperação de conversão, produtividade, margem e caixa.",
+  "reading": "Micron encerrou o 1T fiscal de 2027 com receita, margem e caixa recordes e HBM de 2027 vendida; a tese depende da durabilidade dos preços e do retorno sobre o novo ciclo de capacidade.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-acao-b3",
-    "leitura-de-varejo-conversao-margem-e-caixa",
+    "estudo-educacional-de-stock-eua",
+    "leitura-de-semicondutores-hbm-caixa-e-capex",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -22,17 +22,19 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Lojas Renner/CVM: resultados do terceiro trimestre de 2026, divulgados em 05/11/2026",
-    "Lojas Renner: integração ao Muse da Meta, publicada em 04/12/2026",
-    "Banco Central do Brasil: ata da 283ª reunião do Copom, publicada em 15/12/2026",
-    "IA em Loop: Magic Formula B3 de dezembro de 2026, data-base 30/11/2026"
+    "Micron RI: resultados e comentários preparados do primeiro trimestre fiscal de 2027, divulgados em 17/12/2026",
+    "Micron RI: apresentação do primeiro trimestre fiscal de 2027, divulgada em 17/12/2026",
+    "Micron RI: investimento em embalagem avançada em Marcy, divulgado em 17/12/2026",
+    "Micron e Apple: expansão da parceria de memória, divulgada em 16/12/2026",
+    "SEC EDGAR: Form 8-K da Micron protocolado em 17/12/2026",
+    "IA em Loop: BESST & Buffett Stocks de dezembro de 2026, data-base 01/12/2026"
   ],
-  "tickerOfTheDay": "LREN3",
-  "assetTypeOfTheDay": "acao_b3",
+  "tickerOfTheDay": "MU",
+  "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-16",
-  "dateModified": "2026-12-16",
-  "informationCutoff": "2026-12-16",
-  "updatedAt": "2026-12-16"
+  "editorialDate": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "informationCutoff": "2026-12-18",
+  "updatedAt": "2026-12-18"
 }

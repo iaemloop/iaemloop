@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Micron: HBM, caixa e capacidade</title>
+  <desc id="desc">Painel editorial com receita, margem bruta, fluxo de caixa livre e situação da produção de HBM para 2027.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#14223b"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#45d7b4"/>
+      <stop offset="1" stop-color="#5f8cff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="780" cy="70" r="150" fill="#5f8cff" opacity="0.08"/>
+  <circle cx="110" cy="500" r="190" fill="#45d7b4" opacity="0.07"/>
+  <text x="54" y="58" fill="#45d7b4" font-family="Arial, sans-serif" font-size="18" font-weight="700">MU · 1T FISCAL DE 2027</text>
+  <text x="54" y="98" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="31" font-weight="800">HBM vendida; o teste agora é executar</text>
+  <text x="54" y="129" fill="#aebbd2" font-family="Arial, sans-serif" font-size="17">Recordes de receita e caixa financiam um ciclo industrial mais exigente.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="54" y="166" width="182" height="142" rx="18" fill="#101c30" stroke="#28405f"/>
+    <rect x="252" y="166" width="182" height="142" rx="18" fill="#101c30" stroke="#28405f"/>
+    <rect x="450" y="166" width="182" height="142" rx="18" fill="#101c30" stroke="#28405f"/>
+    <rect x="648" y="166" width="198" height="142" rx="18" fill="#101c30" stroke="#28405f"/>
+  </g>
+  <text x="75" y="200" fill="#91a1bb" font-family="Arial, sans-serif" font-size="14">RECEITA</text>
+  <text x="75" y="242" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="800">US$ 63,6 bi</text>
+  <text x="75" y="275" fill="#45d7b4" font-family="Arial, sans-serif" font-size="15" font-weight="700">+17% no trimestre</text>
+
+  <text x="273" y="200" fill="#91a1bb" font-family="Arial, sans-serif" font-size="14">MARGEM BRUTA</text>
+  <text x="273" y="242" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="800">87,0%</text>
+  <text x="273" y="275" fill="#aebbd2" font-family="Arial, sans-serif" font-size="15">não-GAAP</text>
+
+  <text x="471" y="200" fill="#91a1bb" font-family="Arial, sans-serif" font-size="14">CAIXA LIVRE</text>
+  <text x="471" y="242" fill="#ffffff" font-family="Arial, sans-serif" font-size="29" font-weight="800">US$ 36,5 bi</text>
+  <text x="471" y="275" fill="#aebbd2" font-family="Arial, sans-serif" font-size="15">ajustado</text>
+
+  <text x="669" y="200" fill="#91a1bb" font-family="Arial, sans-serif" font-size="14">HBM 2027</text>
+  <text x="669" y="242" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="800">100% vendida</text>
+  <text x="669" y="275" fill="#45d7b4" font-family="Arial, sans-serif" font-size="15" font-weight="700">preço e volume definidos</text>
+
+  <text x="54" y="354" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="19" font-weight="700">A ponte entre escassez e retorno</text>
+  <rect x="54" y="377" width="792" height="14" rx="7" fill="#243551"/>
+  <rect x="54" y="377" width="615" height="14" rx="7" fill="url(#bar)"/>
+  <g font-family="Arial, sans-serif" font-size="14">
+    <text x="54" y="424" fill="#45d7b4" font-weight="700">Demanda contratada</text>
+    <text x="265" y="424" fill="#f4f7ff">Preço &amp; mix</text>
+    <text x="453" y="424" fill="#f4f7ff">Fábricas &amp; embalagem</text>
+    <text x="700" y="424" fill="#aebbd2">Retorno</text>
+  </g>
+  <line x1="151" y1="398" x2="151" y2="410" stroke="#45d7b4" stroke-width="2"/>
+  <line x1="337" y1="398" x2="337" y2="410" stroke="#5f8cff" stroke-width="2"/>
+  <line x1="564" y1="398" x2="564" y2="410" stroke="#5f8cff" stroke-width="2"/>
+  <line x1="760" y1="398" x2="760" y2="410" stroke="#91a1bb" stroke-width="2"/>
+  <text x="54" y="477" fill="#91a1bb" font-family="Arial, sans-serif" font-size="15">IA em Loop · dados da Micron divulgados em 17/12/2026</text>
+  <text x="846" y="477" text-anchor="end" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Conteúdo educacional</text>
+</svg>
