@@ -57,6 +57,16 @@ for page in pages:
                 if target in ROUTE_MAP.get("source_map", {}) or target.startswith("/blog/"):
                     errors.append(f"legacy_internal_link {rel} -> {target}")
 
+bitcoin_page = V2 / "indicadores/bitcoin.html"
+bitcoin_soup = BeautifulSoup(bitcoin_page.read_text(encoding="utf-8"), "html.parser")
+full_chart_link = bitcoin_soup.find("a", string=lambda value: value and "Abrir gráfico completo" in value)
+expected_chart_url = "https://www.tradingview.com/chart/?symbol=COINBASE%3ABTCUSD"
+if not full_chart_link or full_chart_link.get("href") != expected_chart_url:
+    errors.append(
+        f"bitcoin_full_chart_link={full_chart_link.get('href') if full_chart_link else None} "
+        f"expected={expected_chart_url}"
+    )
+
 if errors:
     print("V2_ROUTE_VALIDATION_FAILED")
     for error in errors[:100]:
