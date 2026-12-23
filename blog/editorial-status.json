@@ -1,15 +1,15 @@
 {
   "knownGaps": [
-    "O dividendo aprovado não demonstra, por si só, recuperação de margem ou de geração de caixa.",
-    "A fotografia da Magic Formula B3 usa dados-base de 30/11/2026 e não substitui a atualização operacional dos próximos trimestres."
+    "A melhora de 20 pontos-base na margem bruta não comprova recuperação sustentável enquanto a receita cai nos canais de atacado e venda direta.",
+    "A meta de economia do programa Pace se estende até o ano fiscal de 2031 e ainda depende de execução, reinvestimento e recuperação da demanda."
   ],
-  "lastPost": "v2/blog/posts/2026-12-21-pomo4-dividendo-margem-caixa.html",
-  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial; evitar repetição imediata de POMO4, MU, LREN3 e COST e priorizar fato primário novo.",
+  "lastPost": "v2/blog/posts/2026-12-23-nike-nke-receita-margem-reestruturacao.html",
+  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de NKE, POMO4, MU e LREN3 e priorizar fato primário novo.",
   "owner": "IA em Loop",
-  "reading": "POMO4 combina valuation comprimido e novo dividendo com queda de receita, margens, lucro e caixa; a tese depende da recuperação operacional.",
+  "reading": "A Nike preservou parte da margem e reduziu despesas, mas a recuperação ainda depende de estabilizar receita, digital, atacado, China e Converse sem excesso de descontos.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-acao-b3",
-    "leitura-de-dividendo-margem-e-caixa",
+    "estudo-educacional-de-stock-eua",
+    "leitura-de-receita-margem-e-reestruturacao",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -22,17 +22,16 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "CVM Dados Abertos: ITR 2026 da Marcopolo, demonstrações consolidadas com data de referência em 30/09/2026",
-    "Marcopolo/CVM: fato relevante sobre dividendos divulgado em 17/12/2026",
-    "Marcopolo/CVM: comunicado de participação acionária relevante entregue em 08/12/2026",
-    "IA em Loop: Magic Formula B3 de dezembro de 2026, dados-base de 30/11/2026"
+    "Nike: resultados do segundo trimestre fiscal de 2027, divulgados em 17/12/2026",
+    "Nike: comentários preparados para a teleconferência do segundo trimestre fiscal de 2027",
+    "Nike/SEC: Formulário 8-K e comunicado de resultados do segundo trimestre fiscal de 2027"
   ],
-  "tickerOfTheDay": "POMO4",
-  "assetTypeOfTheDay": "acao_b3",
+  "tickerOfTheDay": "NKE",
+  "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-21",
-  "dateModified": "2026-12-21",
-  "informationCutoff": "2026-12-21",
-  "updatedAt": "2026-12-21"
+  "editorialDate": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "informationCutoff": "2026-12-23",
+  "updatedAt": "2026-12-23"
 }
