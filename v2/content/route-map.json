@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-25",
   "canonical_home": "/",
   "legacy_public": false,
   "routes": [
@@ -111,6 +111,7 @@
     "/v2/blog/posts/2026-12-18-micron-mu-hbm-caixa-capex.html",
     "/v2/blog/posts/2026-12-21-pomo4-dividendo-margem-caixa.html",
     "/v2/blog/posts/2026-12-23-nike-nke-receita-margem-reestruturacao.html",
+    "/v2/blog/posts/2026-12-25-pgmn3-jcp-aumento-capital-diluicao.html",
     "/v2/blog/posts/selic-caindo-juro-real-focus-2026.html",
     "/v2/index.html",
     "/v2/indicadores/bitcoin.html",
@@ -159,5 +160,5 @@
     "/ranking_magic_formula_dolarizada.html": "/v2/rankings/magic-formula-eua.html",
     "/watchlist_buffett_permanente_eua.html": "/v2/radar/watchlist-buffett-eua.html"
   },
-  "blog_posts": 108
+  "blog_posts": 109
 }

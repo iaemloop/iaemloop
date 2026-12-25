@@ -1,15 +1,15 @@
 {
   "knownGaps": [
-    "A melhora de 20 pontos-base na margem bruta não comprova recuperação sustentável enquanto a receita cai nos canais de atacado e venda direta.",
-    "A meta de economia do programa Pace se estende até o ano fiscal de 2031 e ainda depende de execução, reinvestimento e recuperação da demanda."
+    "A quantidade final de ações dependerá da adesão, do rateio de sobras e da homologação parcial ou total do aumento de capital.",
+    "O efeito econômico sobre margem, caixa, dívida e retorno por ação só poderá ser avaliado nos relatórios posteriores à homologação."
   ],
-  "lastPost": "v2/blog/posts/2026-12-23-nike-nke-receita-margem-reestruturacao.html",
-  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de NKE, POMO4, MU e LREN3 e priorizar fato primário novo.",
+  "lastPost": "v2/blog/posts/2026-12-25-pgmn3-jcp-aumento-capital-diluicao.html",
+  "nextSuggestedPost": "Alternar para Stock EUA na próxima análise empresarial; evitar repetição imediata de PGMN3, NKE, POMO4 e MU e priorizar fato primário novo.",
   "owner": "IA em Loop",
-  "reading": "A Nike preservou parte da margem e reduziu despesas, mas a recuperação ainda depende de estabilizar receita, digital, atacado, China e Converse sem excesso de descontos.",
+  "reading": "A Pague Menos combinou JCP bruto de R$ 170 milhões com aumento de capital de até R$ 140,25 milhões, preservando flexibilidade financeira enquanto transfere o teste da tese para diluição, execução e retorno por ação.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-stock-eua",
-    "leitura-de-receita-margem-e-reestruturacao",
+    "estudo-educacional-de-acao-b3",
+    "leitura-de-capital-diluicao-e-retorno-por-acao",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -22,16 +22,16 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Nike: resultados do segundo trimestre fiscal de 2027, divulgados em 17/12/2026",
-    "Nike: comentários preparados para a teleconferência do segundo trimestre fiscal de 2027",
-    "Nike/SEC: Formulário 8-K e comunicado de resultados do segundo trimestre fiscal de 2027"
+    "Pague Menos: fato relevante sobre JCP e aumento de capital privado, divulgado em 15/12/2026",
+    "Pague Menos: aviso aos acionistas e Anexo E da Resolucao CVM 80, divulgado em 15/12/2026",
+    "IA em Loop: Magic Formula B3 de dezembro de 2026, dados-base de 30/11/2026"
   ],
-  "tickerOfTheDay": "NKE",
-  "assetTypeOfTheDay": "stock_eua",
+  "tickerOfTheDay": "PGMN3",
+  "assetTypeOfTheDay": "acao_b3",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-23",
-  "dateModified": "2026-12-23",
-  "informationCutoff": "2026-12-23",
-  "updatedAt": "2026-12-23"
+  "editorialDate": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "informationCutoff": "2026-12-25",
+  "updatedAt": "2026-12-25"
 }
