@@ -7,6 +7,7 @@ import argparse
 import csv
 from collections.abc import Iterable, Mapping
 from pathlib import Path
+from sector_taxonomy import sector_for_ticker
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -100,7 +101,11 @@ def import_besst_us(source: Path, month: str) -> None:
             "rank": row["rank"],
             "ticker": row["ticker"],
             "empresa": row["empresa"],
-            "setor": row["setor"],
+            "setor": sector_for_ticker(
+                row["ticker"],
+                industry=row["atividade_economica"],
+                raw_sector=row["setor"],
+            ) or row["setor"],
             "industria": row["atividade_economica"],
             "pl": row["p_l"],
             "ev_ebitda": "",
@@ -128,7 +133,11 @@ def import_magic_us(source: Path, month: str) -> None:
             "rank": row["rank"],
             "ticker": row["ticker"],
             "empresa": row["empresa"],
-            "setor": row["setor"],
+            "setor": sector_for_ticker(
+                row["ticker"],
+                industry=row["atividade_economica"],
+                raw_sector=row["setor"],
+            ) or row["setor"],
             "industria": row["atividade_economica"],
             "pl": "",
             "ev_ebitda": "",

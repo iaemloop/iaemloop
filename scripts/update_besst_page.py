@@ -10,6 +10,7 @@ import html
 import re
 from datetime import datetime
 from pathlib import Path
+from sector_taxonomy import sector_for_ticker
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,6 +70,9 @@ def sector_pt(raw: str, segment: str, ticker: str = "") -> str:
     ENGI3 = Energia elétrica, etc.
     """
     t = ticker.strip().upper()
+    canonical = sector_for_ticker(t, industry=segment, raw_sector=raw)
+    if canonical:
+        return canonical
     if t in TICKER_SECTOR_PT:
         return TICKER_SECTOR_PT[t]
     seg = str(segment or "")

@@ -26,6 +26,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 import shutil
+from sector_taxonomy import sector_for_ticker
 
 ROOT = Path(__file__).resolve().parents[1]
 BESST_CSV = ROOT / "outputs" / "barsi_screener_latest.csv"
@@ -133,6 +134,9 @@ def sector(row: dict[str, str]) -> str:
     ticker = row.get("ticker", "").strip().upper()
     raw = row.get("setor", "") or row.get("sector", "")
     segment = row.get("segmento", "") or row.get("industry", "")
+    canonical = sector_for_ticker(ticker, industry=segment, raw_sector=raw)
+    if canonical:
+        return canonical
     if ticker in SECTOR_BY_TICKER:
         return SECTOR_BY_TICKER[ticker]
     if "Bank" in segment or "Financial" in raw:
@@ -231,7 +235,7 @@ def build_magic_table(month: str) -> str:
         body.append(
             f'<tr><td style="color:#E4D17F;font-weight:700">{pos}</td>'
             f'<td style="color:#AA8451;font-weight:600">{html.escape(ticker)}</td>'
-            f'<td>{html.escape(row.get("setor") or sector(row))}</td>'
+            f'<td>{html.escape(sector(row))}</td>'
             f'<td style="color:#10b981">{pct(roic)}</td>'
             f'<td>{pct(ey)}</td>'
             f'<td>{html.escape(str(ev_ebit))}</td>'

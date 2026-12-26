@@ -26,6 +26,7 @@ import html
 import re
 from datetime import datetime
 from pathlib import Path
+from sector_taxonomy import sector_for_ticker
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -189,7 +190,7 @@ def extract_rows(page_html: str) -> list[dict[str, str]]:
             {
                 "pos": strip_tags(cells[0]),
                 "ticker": ticker,
-                "setor": SECTOR_BY_TICKER.get(ticker, "Não classificado"),
+                "setor": sector_for_ticker(ticker) or SECTOR_BY_TICKER.get(ticker, "Não classificado"),
                 "roic": strip_tags(cells[roic_index]),
                 "ey": strip_tags(cells[ey_index]),
                 "ev_ebit": strip_tags(cells[ev_ebit_index]),
@@ -229,7 +230,7 @@ def rows_from_csv() -> list[dict[str, str]]:
             ticker = row.get("ticker", "").strip().upper()
             if not ticker:
                 continue
-            sector = SECTOR_BY_TICKER.get(ticker, "Não classificado")
+            sector = sector_for_ticker(ticker) or SECTOR_BY_TICKER.get(ticker, "Não classificado")
             try:
                 roic = float(row.get("roic", 0) or 0)
             except ValueError:
@@ -369,7 +370,7 @@ def update_csv(rows: list[dict[str, str]]) -> None:
         keep_tickers = {row["ticker"] for row in rows[:20]}
         for row in reader:
             ticker = row.get("ticker", "").strip().upper()
-            sector = SECTOR_BY_TICKER.get(ticker, "Não classificado")
+            sector = sector_for_ticker(ticker) or SECTOR_BY_TICKER.get(ticker, "Não classificado")
             if ticker not in keep_tickers:
                 continue
             row["setor"] = sector

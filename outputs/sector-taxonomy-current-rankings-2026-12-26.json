@@ -1,0 +1,38 @@
+{
+  "escopo": "current-rankings",
+  "raiz": "/Users/diegoteixeira/.hermes/cache/scratch/iaemloop-sector-fix-20261226",
+  "arquivos_html": 4,
+  "linhas_ticker_setor": 67,
+  "tickers_distintos": 64,
+  "rotulos_bloqueados": 0,
+  "divergencias_mapa": 0,
+  "familias_inconsistentes": 0,
+  "status": "aprovado",
+  "arquivos": [
+    {
+      "arquivo": "v2/rankings/besst-buffett-b3.html",
+      "linhas_ticker_setor": 7,
+      "rotulos_bloqueados": 0,
+      "divergencias_mapa": 0
+    },
+    {
+      "arquivo": "v2/rankings/magic-formula-b3.html",
+      "linhas_ticker_setor": 20,
+      "rotulos_bloqueados": 0,
+      "divergencias_mapa": 0
+    },
+    {
+      "arquivo": "v2/rankings/besst-buffett-eua.html",
+      "linhas_ticker_setor": 20,
+      "rotulos_bloqueados": 0,
+      "divergencias_mapa": 0
+    },
+    {
+      "arquivo": "v2/rankings/magic-formula-eua.html",
+      "linhas_ticker_setor": 20,
+      "rotulos_bloqueados": 0,
+      "divergencias_mapa": 0
+    }
+  ],
+  "erros": []
+}

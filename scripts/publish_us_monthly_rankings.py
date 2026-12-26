@@ -6,6 +6,7 @@ import html
 import json
 import re
 from pathlib import Path
+from sector_taxonomy import sector_for_ticker
 
 ROOT = Path(__file__).resolve().parents[1]
 MONTHS = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
@@ -80,7 +81,11 @@ def table_rows(rows, magic):
                 cells.append(value + suffix)
             except (ValueError, KeyError):
                 cells.append('-')
-        sector = INDUSTRIES.get(row.get('industria'), SECTORS.get(row.get('setor'), row.get('setor', '-')))
+        sector = sector_for_ticker(
+            row.get('ticker', ''),
+            industry=row.get('industria'),
+            raw_sector=row.get('setor'),
+        ) or INDUSTRIES.get(row.get('industria'), SECTORS.get(row.get('setor'), row.get('setor', '-')))
         body.append(f"<tr><td class='rank'>{i}</td><td class='ticker'>{html.escape(row['ticker'])}</td>"
                     f"<td>{html.escape(row['empresa'])}</td><td>{html.escape(sector)}</td>" +
                     ''.join(f'<td>{value}</td>' for value in cells) + '</tr>')
