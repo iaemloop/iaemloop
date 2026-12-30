@@ -597,7 +597,13 @@ def build() -> None:
     indicator_cards = [
         card("Indicador Buffett","Bolsa dividida pelo PIB nos EUA e no Brasil.","/v2/indicadores/buffett.html","Valuation macro","01","blue"),
         card("Guia Bitcoin","Ciclos, preço e indicadores do ativo digital.","/v2/indicadores/bitcoin.html","Ativo digital","02","gold"),
+        card("Custos por corretora — 2026","Corretagem, taxas de bolsa, IOF, câmbio/spread e percentual sobre aportes.","/v2/indicadores/custos-corretoras.html","Custos de execução","03","lime"),
     ]
+    # This independently authored public page must survive editorial rebuilds.
+    costs_page = V2 / "indicadores/custos-corretoras.html"
+    if not costs_page.is_file():
+        raise FileNotFoundError("Missing published costs indicator")
+    outputs["indicadores/custos-corretoras.html"] = costs_page.read_text(encoding="utf-8")
     outputs["indicadores/index.html"] = hub("Contexto muda o peso de cada sinal.","Indicadores","Ferramentas para observar valuation agregado, ciclos e ativos fora das carteiras de ações.",indicator_cards,"v2-indicators")
 
     for route in ROUTES:

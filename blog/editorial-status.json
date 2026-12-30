@@ -1,15 +1,15 @@
 {
   "knownGaps": [
-    "Os bookings de 12 meses melhoram a visibilidade, mas não revelam sozinhos prazo, preço, cancelamentos ou margem de cada contrato.",
-    "A economia prevista pelo Project Leap ainda precisa aparecer em crescimento orgânico, margem contábil e fluxo de caixa depois dos custos de transformação."
+    "O orçamento é estimativa e pode mudar com as condições econômicas.",
+    "A composição do investimento não demonstra aumento futuro de dividendos nem retorno específico dos projetos."
   ],
-  "lastPost": "v2/blog/posts/2026-12-28-cognizant-ctsh-bookings-margem-project-leap.html",
-  "nextSuggestedPost": "Alternar para Ação B3 na próxima análise empresarial; evitar repetição imediata de CTSH, PGMN3, NKE e POMO4 e priorizar fato primário novo.",
+  "lastPost": "v2/blog/posts/2026-12-30-ggbr4-capex-2027-manutencao-caixa.html",
+  "nextSuggestedPost": "Estudo de empresa com fato primário verificável e relevância econômica.",
   "owner": "IA em Loop",
-  "reading": "A Cognizant elevou receita, margem ajustada e bookings acumulados, mas a queda dos bookings trimestrais e do caixa acumulado mantém o foco na conversão dos contratos e no retorno do Project Leap.",
+  "reading": "O investimento total previsto cai, mas manutenção aumenta; preservar ativos e gerar caixa exige testar a rentabilidade ao longo do ciclo.",
   "requiredDailyOutputs": [
-    "estudo-educacional-de-stock-eua",
-    "leitura-de-bookings-margem-e-fluxo-de-caixa",
+    "estudo-educacional-de-acao-b3",
+    "leitura-de-investimento-e-caixa",
     "registro-editorial-publico-v2"
   ],
   "rules": [
@@ -22,16 +22,16 @@
     "Publicar e manter como superficie publica canonica somente a versao 2 do site."
   ],
   "sourcesUsed": [
-    "Cognizant: resultados do terceiro trimestre de 2026, divulgados em 29/10/2026",
-    "Cognizant/SEC: Formulario 10-Q do trimestre encerrado em 30/09/2026",
-    "IA em Loop: Magic Formula Stocks de dezembro de 2026, base de preco de 01/12/2026"
+    "Gerdau: fato relevante de 30/11/2026, plano de investimentos 2026 e 2027.",
+    "Gerdau S.A.: resultados do terceiro trimestre de 2026, 26/10/2026.",
+    "IA em Loop: BESST & Buffett B3 de dezembro de 2026."
   ],
-  "tickerOfTheDay": "CTSH",
-  "assetTypeOfTheDay": "stock_eua",
+  "tickerOfTheDay": "GGBR4",
+  "assetTypeOfTheDay": "acao_b3",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-28",
-  "dateModified": "2026-12-28",
-  "informationCutoff": "2026-12-28",
-  "updatedAt": "2026-12-28"
+  "editorialDate": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "informationCutoff": "2026-12-30",
+  "updatedAt": "2026-12-30"
 }
