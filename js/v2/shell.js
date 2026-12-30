@@ -6,21 +6,22 @@
   // the session and approval against Supabase under RLS.
   if (!window.IAEMLOOPAuth && !window.location.pathname.startsWith('/privado/')) {
     const activityKey = 'iaemloop:last_activity_at';
-    const limit = 12 * 60 * 60 * 1000;
+    const limit = 10 * 60 * 1000;
     let lastWrite = 0;
-    const track = () => {
+    const track = (force = false) => {
       try {
         const now = Date.now();
         const last = Number(localStorage.getItem(activityKey));
         if (!localStorage.getItem('iaemloop-auth-token') || !last || now - last >= limit) return;
-        if (now - lastWrite < 5000) return;
+        if (!force && now - lastWrite < 5000) return;
         localStorage.setItem(activityKey, String(now));
         lastWrite = now;
       } catch (_) {}
     };
     ['click', 'keydown', 'scroll', 'touchstart', 'mousemove'].forEach((name) => {
-      window.addEventListener(name, track, {passive: true});
+      window.addEventListener(name, () => track(), {passive: true});
     });
+    window.addEventListener('pagehide', () => track(true));
     track();
   }
 

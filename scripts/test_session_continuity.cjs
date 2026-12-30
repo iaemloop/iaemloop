@@ -14,13 +14,25 @@ function boot(file, store = new Map(), clock = {now: 100000000}, cfg = {}) {
 }
 (async()=>{
  for (const file of ['js/iaemloop-auth.js','js/v2/auth.js']) {
-  let s = boot(file); assert.equal(s.window.IAEMLOOPAuth.idleLimitMs(),43200000,`${file}: default must be 12 hours`);
+  let s = boot(file); assert.equal(s.window.IAEMLOOPAuth.idleLimitMs(),600000,`${file}: default must be 10 minutes`);
   s = boot(file,new Map([['iaemloop:last_activity_at','99999000']]),{now:100000000});
   s.events.click(); const first=[...s.timers.values()][0]; assert.ok(first);
   s.store.set('iaemloop:last_activity_at','100000500'); s.clock.now=100000501;
   first.fn(); await Promise.resolve(); assert.equal(s.signs(),0,`${file}: stale timer must reread other-tab activity`);
-  s.clock.now=143200501; [...s.timers.values()].at(-1).fn(); await Promise.resolve(); assert.equal(s.signs(),1,`${file}: actual idle expiry must sign out`);
+  s.clock.now=100600501; [...s.timers.values()].at(-1).fn(); await Promise.resolve(); assert.equal(s.signs(),1,`${file}: actual idle expiry must sign out`);
   s=boot(file,new Map([['iaemloop:last_activity_at','99999000']]),{now:100000000});s.events.click();s.clock.now+=1000;s.events.pagehide();assert.equal(s.store.get('iaemloop:last_activity_at'),'100001000');
+  // Two tabs share activity; an expiry is never resurrected by local events.
+  const shared = new Map([['iaemloop:last_activity_at','100000000']]);
+  const clock = {now:100000000};
+  const a=boot(file,shared,clock), b=boot(file,shared,clock);
+  a.events.click(); clock.now+=599999; b.events.click();
+  [...a.timers.values()].at(-1).fn(); await Promise.resolve(); assert.equal(a.signs(),0);
+  clock.now+=600000; a.events.click(); a.events.pagehide();
+  assert.equal(shared.get('iaemloop:last_activity_at'),'100599999','expired activity cannot renew');
+  [...a.timers.values()].at(-1).fn(); await Promise.resolve(); assert.equal(a.signs(),1);
+  b.events.storage({key:'iaemloop:last_activity_at',newValue:null}); await Promise.resolve();
+  assert.equal(b.signs(),1,'cross-tab logout must clear session');
+  assert.equal(shared.has('iaemloop:last_activity_at'),false);
  }
  // Exercise the public bridge with metadata-only fixtures; no real auth tokens.
  const shell = fs.readFileSync(path.join(root,'js/v2/shell.js'),'utf8');
@@ -34,10 +46,11 @@ function boot(file, store = new Map(), clock = {now: 100000000}, cfg = {}) {
    return state;
  }
  assert.equal(publicVisit(99999000).get('iaemloop:last_activity_at'),'100000000');
+ assert.equal(publicVisit(99000000).get('iaemloop:last_activity_at'),'99000000','public bridge must respect ten minutes');
  assert.equal(publicVisit(1).get('iaemloop:last_activity_at'),'1','public navigation cannot revive expired session');
  assert.equal(publicVisit(null).has('iaemloop:last_activity_at'),false,'public navigation cannot invent signed-in activity');
  assert.equal(publicVisit(99999000,false).get('iaemloop:last_activity_at'),'99999000');
- const source=fs.readFileSync(path.join(root,'js/iaemloop-auth-config.js'),'utf8');assert.match(source,/sessionIdleMinutes:\s*720/);
+ const source=fs.readFileSync(path.join(root,'js/iaemloop-auth-config.js'),'utf8');assert.match(source,/sessionIdleMinutes:\s*10/);
  function checkAuthCache(dir) {
    for (const entry of fs.readdirSync(dir,{withFileTypes:true})) {
      if (entry.name === '.git') continue;
@@ -46,13 +59,16 @@ function boot(file, store = new Map(), clock = {now: 100000000}, cfg = {}) {
      else if (entry.name.endsWith('.html')) {
        const text = fs.readFileSync(full,'utf8');
        for (const match of text.matchAll(/<script[^>]+src=["']([^"']+)/g)) {
-         if (/\/(?:iaemloop-auth(?:-config)?|v2\/auth)\.js(?:\?|$)/.test(match[1])) {
-           assert.ok(match[1].includes('?v=20261016-session2'),`stale auth cache: ${full} ${match[1]}`);
+         if (/\/v2\/shell\.js(?:\?|$)/.test(match[1])) {
+          assert.ok(/\?v=(?:11|20261230-session10)$/.test(match[1]), `stale shell cache: ${full} ${match[1]}`);
+        }
+        if (/\/(?:iaemloop-auth(?:-config)?|v2\/auth)\.js(?:\?|$)/.test(match[1])) {
+           assert.ok(match[1].includes('?v=20261230-session10'),`stale auth cache: ${full} ${match[1]}`);
          }
        }
      }
    }
  }
  checkAuthCache(root);
- console.log('SESSION_CONTINUITY_OK defaults=12h stale_timer=protected pagehide=flushed legacy_and_v2=2 auth_cache_inventory=all');
+ console.log('SESSION_CONTINUITY_OK defaults=10min stale_timer=protected pagehide=flushed legacy_and_v2=2 auth_cache_inventory=all');
 })().catch(e=>{console.error(e);process.exitCode=1;});

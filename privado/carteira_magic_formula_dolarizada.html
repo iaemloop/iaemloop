@@ -5,8 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <title>Carteira Magic Formula Dolarizada | IA em Loop V2</title>
-  <link rel="stylesheet" href="/css/v2/observatory.css?v=20261016-session2">
-  <link rel="stylesheet" href="/css/v2/custody.css?v=20261016-session2">
+  <link rel="stylesheet" href="/css/v2/observatory.css?v=20261230-session10">
+  <link rel="stylesheet" href="/css/v2/custody.css?v=20261230-session10">
+  <style data-auth-bootstrap>
+    html:not([data-auth-state="ready"]) [data-auth-pending-ui]{display:none!important}
+    html[data-auth-state="ready"] [data-auth-loading]{display:none!important}
+    [data-auth-loading]{padding:24px;text-align:center}
+  </style>
 </head>
 <body class="v2-page v2-custody-page">
   <main class="wrap custody-shell">
@@ -14,12 +19,13 @@
       <a class="v2-brand" href="/privado/v2/index.html"><span class="v2-brand-mark">∞</span><span>IA em Loop<small>Custódia privada · V2</small></span></a>
       <nav class="custody-actions" aria-label="Navegação da custódia">
         <a class="pill" href="/privado/v2/minha-carteira.html">Minha carteira</a>
-        <a class="pill" href="/privado/v2/index.html">Observatório</a>
+        <a class="pill" href="/privado/v2/index.html">Portfólio</a>
         <button class="logout" type="button" onclick="IAEMLOOPAuth.logout()">Sair</button>
       </nav>
     </header>
 
-    <section class="gate custody-gate" data-requires-approved-user>
+    <p data-auth-loading role="status" aria-live="polite">Validando sessão e acesso…</p>
+    <section class="gate custody-gate" data-requires-approved-user data-auth-pending-ui>
       <p class="v2-kicker">Fronteira privada</p>
       <h1>Login necessário</h1>
       <p data-auth-status role="status" aria-live="assertive" aria-atomic="true">Validando sua sessão e aprovação...</p>
@@ -38,8 +44,9 @@
     </section>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2"></script>
-  <script src="../js/iaemloop-auth-config.js?v=20261016-session2"></script>
-  <script src="../js/v2/auth.js?v=20261016-session2"></script>
-  <script src="../js/v2/custody-shell.js?v=20261016-session2"></script>
+  <script src="../js/iaemloop-auth-config.js?v=20261230-session10"></script>
+  <script src="../js/v2/auth.js?v=20261230-session10"></script>
+  <script src="../js/v2/custody-shell.js?v=20261230-session10"></script>
+  <noscript>JavaScript é necessário para validar o acesso privado. Nenhum dado privado foi carregado.</noscript>
 </body>
 </html>

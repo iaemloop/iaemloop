@@ -4,17 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Observatório privado | IA em Loop V2</title>
+  <title>Portfólio privado | IA em Loop V2</title>
   <link rel="stylesheet" href="/css/v2/observatory.css?v=1">
+  <style data-auth-bootstrap>
+    html:not([data-auth-state="ready"]) [data-auth-pending-ui]{display:none!important}
+    html[data-auth-state="ready"] [data-auth-loading]{display:none!important}
+    [data-auth-loading]{padding:24px;text-align:center}
+  </style>
 </head>
 <body class="v2-page">
   <main class="v2-private-hub">
     <div class="topbar">
-      <a class="v2-brand" href="/v2/index.html"><span class="v2-brand-mark">∞</span><span>IA em Loop<small>Private observatory · V2</small></span></a>
+      <a class="v2-brand" href="/v2/index.html"><span class="v2-brand-mark">∞</span><span>IA em Loop<small>Private portfolio · V2</small></span></a>
       <div class="top-actions"><a class="pill" href="/v2/index.html">V2 pública</a><button class="logout" type="button" onclick="IAEMLOOPAuth.logout()">Sair</button></div>
     </div>
 
-    <section class="gate" data-requires-approved-user>
+    <p data-auth-loading role="status" aria-live="polite">Validando sessão e acesso…</p>
+    <section class="gate" data-requires-approved-user data-auth-pending-ui>
       <p class="v2-kicker">Fronteira privada</p><h1>Login necessário</h1>
       <p data-auth-status>Validando acesso aprovado...</p>
       <a class="btn" href="../../v2/area-privada.html?redirect=/privado/v2/index.html">Entrar novamente</a>
@@ -23,7 +29,7 @@
     <section class="private-content">
       <div class="v2-hub-hero">
         <article class="v2-pulse">
-          <p class="v2-kicker">Acesso aprovado · observatório privado</p>
+          <p class="v2-kicker">Acesso aprovado · portfólio privado</p>
           <h1>O patrimônio em movimento.</h1>
           <p>Quatro estratégias, uma visão consolidada e caminhos claros para investigar cada posição sem transformar toda informação em urgência.</p>
           <p data-auth-status>Validando sessão...</p>
@@ -52,9 +58,10 @@
     </section>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2"></script>
-  <script src="../../js/iaemloop-auth-config.js?v=20261016-session2"></script>
-  <script src="../../js/v2/auth.js?v=20261016-session2"></script>
+  <script src="../../js/iaemloop-auth-config.js?v=20261230-session10"></script>
+  <script src="../../js/v2/auth.js?v=20261230-session10"></script>
   <script src="../../js/privado/admin-nav.js"></script>
-  <script src="../../js/v2/shell.js?v=1"></script>
+  <script src="../../js/v2/shell.js?v=20261230-session10"></script>
+  <noscript>JavaScript é necessário para validar o acesso privado. Nenhum dado privado foi carregado.</noscript>
 </body>
 </html>

@@ -8,7 +8,7 @@
 
   const cfg = window.IAEMLOOP_AUTH_CONFIG || {};
   const ACTIVITY_KEY = 'iaemloop:last_activity_at';
-  const DEFAULT_IDLE_MINUTES = 720;
+  const DEFAULT_IDLE_MINUTES = 10;
   const ACTIVITY_WRITE_INTERVAL_MS = 5000;
   let lastActivityWrite = 0;
   let lastActivityMemory = null;
@@ -20,6 +20,11 @@
   let approvedSessionPromise = null;
   let signupPending = false;
   let signupCooldownTimer = null;
+
+  // Only presentation state: it never authorizes private content.
+  function finishAuthCheck() {
+    document.documentElement.dataset.authState = 'ready';
+  }
 
   const statusEl = () => document.querySelector('[data-auth-status]') || document.getElementById('notice');
   const setStatus = (message, kind = 'info') => {
@@ -319,6 +324,11 @@
     if (error) throw error;
     if (!data.user) return { user: null, profile: null, expired: false };
     const profile = await getApprovedProfile(sb, data.user.id);
+    // Approval/network responses may return after an idle expiry or cross-tab logout.
+    if (invalidatingSession || isIdleExpired()) {
+      await invalidateSession('Sessão expirada. Faça login novamente.', { redirect: true, reason: 'idle' });
+      return { user: null, profile: null, expired: true };
+    }
     if (profile && profile.status === 'approved') {
       if (lastActivityAt() === null) markActivity(true);
       scheduleIdleExpiry();
@@ -399,20 +409,25 @@
     const sb = client();
     if (!sb) {
       setStatus(`Acesso privado indisponível: ${configIssue()}.`, 'warn');
+      finishAuthCheck();
       return;
     }
+    let opening = false;
     try {
       const session = await getApprovedSessionShared(sb);
       if (session.profile && session.profile.status === 'approved') {
         const paramsRedirect = new URLSearchParams(location.search).get('redirect');
         const target = normalizeRedirect(form.dataset.redirect || paramsRedirect || cfg.defaultRedirect);
         setStatus('Sessão ativa. Abrindo área privada...', 'ok');
-        window.location.assign(target);
+        opening = true;
+        window.location.replace(target);
       } else if (session.expired) {
         setStatus('Sessão expirada por inatividade. Faça login novamente.', 'warn');
       }
     } catch (_) {
       await invalidateSession('Não foi possível confirmar uma sessão existente. Entre novamente.', { kind: 'error' });
+    } finally {
+      if (!opening) finishAuthCheck();
     }
   }
 
@@ -674,6 +689,7 @@
       .eq('slug', slug)
       .maybeSingle();
     if (error) throw error;
+    if (invalidatingSession || isIdleExpired() || document.documentElement.dataset.auth !== 'approved') return;
     if (!data || !data.html) {
       clearPrivatePageContent();
       setStatus('Custódia privada ainda não foi publicada no Supabase para esta carteira.', 'warn');
@@ -708,6 +724,7 @@
       gate.hidden = false;
       clearApprovedUi();
       setStatus(`Área privada indisponível: ${configIssue()}. Nenhum dado real foi carregado.`, 'warn');
+      finishAuthCheck();
       return;
     }
     try {
@@ -731,6 +748,8 @@
         kind: 'error', redirect: true, reason: 'validation'
       });
       setStatus('Não foi possível validar aprovação: ' + error.message, 'error');
+    } finally {
+      finishAuthCheck();
     }
   }
 
@@ -752,10 +771,11 @@
         if (!recoveryMode) showAuthForm(tab.dataset.tab);
       });
     });
-    if (handleRecoveryCallbackError()) return;
+    if (handleRecoveryCallbackError()) { finishAuthCheck(); return; }
     const sb = client();
     installAuthStateListener(sb);
     protectPage();
     if (!hasAuthCallbackHint()) autoOpenIfAlreadyApproved();
+    else finishAuthCheck();
   });
 })();
