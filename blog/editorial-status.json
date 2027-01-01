@@ -1,37 +1,18 @@
 {
-  "knownGaps": [
-    "O orçamento é estimativa e pode mudar com as condições econômicas.",
-    "A composição do investimento não demonstra aumento futuro de dividendos nem retorno específico dos projetos."
-  ],
-  "lastPost": "v2/blog/posts/2026-12-30-ggbr4-capex-2027-manutencao-caixa.html",
+  "knownGaps": ["As metas de 2027 são projeções da administração, não resultados realizados.", "O ajuste da semana extra não isola câmbio, aquisições nem outros efeitos e não mede crescimento orgânico.", "A mudança de modelos comerciais limita comparações isoladas de ARR."],
+  "lastPost": "v2/blog/posts/2027-01-01-adbe-adobe-semana-extra-crescimento-2027.html",
   "nextSuggestedPost": "Estudo de empresa com fato primário verificável e relevância econômica.",
   "owner": "IA em Loop",
-  "reading": "O investimento total previsto cai, mas manutenção aumenta; preservar ativos e gerar caixa exige testar a rentabilidade ao longo do ciclo.",
-  "requiredDailyOutputs": [
-    "estudo-educacional-de-acao-b3",
-    "leitura-de-investimento-e-caixa",
-    "registro-editorial-publico-v2"
-  ],
-  "rules": [
-    "Nao publicar recomendacao personalizada de investimento.",
-    "Nao inventar fonte, preco, noticia ou fala de terceiros.",
-    "Manter texto publico sem conteudo operacional interno.",
-    "Nao publicar post vazio; todo post deve ter tese, evidencias, riscos e leitura pratica.",
-    "Manter selecao de pauta baseada em merito economico, dados verificaveis e relevancia educacional.",
-    "Sinais sociais e de mercado sao gatilhos editoriais, nao pauta pronta: antes de publicar, apurar fatos atuais, noticias, precos/contexto de mercado e contrapontos.",
-    "Publicar e manter como superficie publica canonica somente a versao 2 do site."
-  ],
-  "sourcesUsed": [
-    "Gerdau: fato relevante de 30/11/2026, plano de investimentos 2026 e 2027.",
-    "Gerdau S.A.: resultados do terceiro trimestre de 2026, 26/10/2026.",
-    "IA em Loop: BESST & Buffett B3 de dezembro de 2026."
-  ],
-  "tickerOfTheDay": "GGBR4",
-  "assetTypeOfTheDay": "acao_b3",
+  "reading": "A semana adicional eleva a comparação nominal; demanda criativa, retenção e caixa precisam sustentar a transição.",
+  "requiredDailyOutputs": ["estudo-educacional-de-stock-eua", "leitura-de-crescimento-e-caixa", "registro-editorial-publico-v2"],
+  "rules": ["Nao publicar recomendacao personalizada de investimento.", "Nao inventar fonte, preco, noticia ou fala de terceiros.", "Manter texto publico sem conteudo operacional interno.", "Nao publicar post vazio; todo post deve ter tese, evidencias, riscos e leitura pratica.", "Manter selecao de pauta baseada em merito economico, dados verificaveis e relevancia educacional.", "Publicar e manter como superficie publica canonica somente a versao 2 do site."],
+  "sourcesUsed": ["Adobe: resultados do quarto trimestre e ano fiscal de 2026, 09/12/2026.", "Adobe: apresentação e comentários preparados do quarto trimestre fiscal de 2026, 09/12/2026."],
+  "tickerOfTheDay": "ADBE",
+  "assetTypeOfTheDay": "stock_eua",
   "custodyPerspective": "nao_publicada",
   "draftStatus": "publicado_v2",
-  "editorialDate": "2026-12-30",
-  "dateModified": "2026-12-30",
-  "informationCutoff": "2026-12-30",
-  "updatedAt": "2026-12-30"
+  "editorialDate": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "informationCutoff": "2027-01-01",
+  "updatedAt": "2027-01-01"
 }

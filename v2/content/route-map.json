@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2027-01-01",
   "canonical_home": "/",
   "legacy_public": false,
   "routes": [
@@ -114,6 +114,7 @@
     "/v2/blog/posts/2026-12-25-pgmn3-jcp-aumento-capital-diluicao.html",
     "/v2/blog/posts/2026-12-28-cognizant-ctsh-bookings-margem-project-leap.html",
     "/v2/blog/posts/2026-12-30-ggbr4-capex-2027-manutencao-caixa.html",
+    "/v2/blog/posts/2027-01-01-adbe-adobe-semana-extra-crescimento-2027.html",
     "/v2/blog/posts/selic-caindo-juro-real-focus-2026.html",
     "/v2/index.html",
     "/v2/indicadores/bitcoin.html",
@@ -163,5 +164,5 @@
     "/ranking_magic_formula_dolarizada.html": "/v2/rankings/magic-formula-eua.html",
     "/watchlist_buffett_permanente_eua.html": "/v2/radar/watchlist-buffett-eua.html"
   },
-  "blog_posts": 111
+  "blog_posts": 112
 }
