@@ -667,7 +667,12 @@ def build() -> None:
     for legacy, destination in LEGACY_REDIRECTS.items():
         apply_legacy_redirect(ROOT / legacy.lstrip("/"), destination)
     # Editorial source posts retain their authored article body so the next build
-    # can regenerate V2. Their source heads carry the legacy noindex redirect.
+    # can regenerate V2. Apply redirects to discovered posts, including new ones.
+    for post in posts:
+        source_path = ROOT / str(post["source"])
+        source_head = BeautifulSoup(source_path.read_text(encoding="utf-8"), "html.parser").head
+        if source_head is not None and not source_head.find("meta", attrs={"http-equiv": re.compile("^refresh$", re.I)}):
+            apply_legacy_redirect(source_path, "/v2/blog/posts/" + str(post["slug"]))
 
     print(f"V2_BUILD_OK pages={len(outputs)} blog_posts={len(posts)} canonical_urls={len(canonical_routes)}")
 
